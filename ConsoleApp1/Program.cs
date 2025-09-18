@@ -1,10 +1,10 @@
 ﻿namespace ConsoleApp1
 {
-    internal class Program
+    public class Ispit
     {
         static void Main(string[] args)
         {
-            Console.WriteLine("Hello, World!");
+            Console.WriteLine("Hello,world");
         }
     }
 }
